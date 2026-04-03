@@ -258,6 +258,26 @@ img {
   font-size: 0.75rem;
   color: #b8a88a;
   letter-spacing: 0.1em;
+  margin-bottom: 32px;
+}
+
+.hero-cta-wrap {
+  margin-top: 8px;
+}
+
+.hero-tel-number {
+  display: block;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #a08460;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.hero-tel-note {
+  font-size: 0.75rem;
+  color: #b8a88a;
 }
 
 /* Sunflower decorative element */
@@ -272,6 +292,64 @@ img {
 .sunflower-deco svg {
   width: 100%;
   height: 100%;
+}
+
+/* ============================================
+   TROUBLE (お悩み共感) SECTION
+   ============================================ */
+.trouble {
+  padding: 80px 20px;
+}
+
+.trouble-question {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #5d4e37;
+  text-align: center;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.trouble-list {
+  list-style: none;
+  max-width: 520px;
+  margin: 0 auto 32px;
+}
+
+.trouble-list li {
+  position: relative;
+  padding: 14px 16px 14px 44px;
+  font-size: 0.95rem;
+  color: #5d4e37;
+  border-bottom: 1px solid #ece6db;
+  line-height: 1.7;
+}
+
+.trouble-list li::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d4a017;
+  opacity: 0.6;
+}
+
+.trouble-list li:last-child {
+  border-bottom: none;
+}
+
+.trouble-answer {
+  text-align: center;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #a08460;
+  line-height: 1.8;
 }
 
 /* ============================================
@@ -374,6 +452,144 @@ img {
 }
 
 /* ============================================
+   MID-CTA (中間CTA)
+   ============================================ */
+.mid-cta {
+  padding: 48px 20px;
+  text-align: center;
+  background: linear-gradient(170deg, #f5f0e8 0%, #f0ead8 100%);
+}
+
+.mid-cta-text {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #5d4e37;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.mid-cta-loss {
+  font-size: 0.85rem;
+  color: #a08460;
+  margin-bottom: 20px;
+}
+
+/* ============================================
+   FLOW (施術の流れ) SECTION
+   ============================================ */
+.flow {
+  padding: 80px 20px;
+}
+
+.flow-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin-top: 20px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.flow-step {
+  position: relative;
+  padding: 24px 24px 24px 72px;
+}
+
+.flow-step::before {
+  content: attr(data-step);
+  position: absolute;
+  left: 16px;
+  top: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #a08460;
+  color: #fff;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.flow-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 35px;
+  top: 64px;
+  bottom: -1px;
+  width: 2px;
+  background: #d9ccb8;
+}
+
+.flow-step-title {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #5d4e37;
+  margin-bottom: 4px;
+}
+
+.flow-step-text {
+  font-size: 0.85rem;
+  color: #7a7067;
+  line-height: 1.7;
+}
+
+/* ============================================
+   OWNER (店主メッセージ) SECTION
+   ============================================ */
+.owner {
+  padding: 80px 20px;
+}
+
+.owner-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 28px;
+  border: 1px solid #ece6db;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.owner-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f0ead8, #e0cfa8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2rem;
+}
+
+.owner-name {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #5d4e37;
+  margin-bottom: 4px;
+}
+
+.owner-role {
+  font-size: 0.78rem;
+  color: #b8a88a;
+  margin-bottom: 20px;
+}
+
+.owner-message {
+  font-size: 0.92rem;
+  color: #5d4e37;
+  line-height: 2;
+  text-align: left;
+}
+
+/* ============================================
    VOICE SECTION
    ============================================ */
 .voice {
@@ -444,6 +660,68 @@ img {
   color: #b8a88a;
   margin-top: 12px;
   text-align: right;
+}
+
+/* ============================================
+   FAQ SECTION
+   ============================================ */
+.faq {
+  padding: 80px 20px;
+}
+
+.faq-list {
+  margin-top: 20px;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+  border: 1px solid #ece6db;
+}
+
+.faq-q {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #5d4e37;
+  margin-bottom: 10px;
+  padding-left: 28px;
+  position: relative;
+}
+
+.faq-q::before {
+  content: 'Q';
+  position: absolute;
+  left: 0;
+  top: -1px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #d4a017;
+}
+
+.faq-a {
+  font-size: 0.88rem;
+  color: #7a7067;
+  line-height: 1.8;
+  padding-left: 28px;
+  position: relative;
+}
+
+.faq-a::before {
+  content: 'A';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #a08460;
 }
 
 /* ============================================
@@ -572,6 +850,60 @@ img {
 }
 
 /* ============================================
+   FLOATING CTA (モバイル)
+   ============================================ */
+.floating-cta {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: rgba(93,78,55,0.97);
+  padding: 12px 20px;
+  text-align: center;
+  box-shadow: 0 -2px 16px rgba(0,0,0,0.12);
+}
+
+.floating-cta a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #a08460;
+  color: #fff;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 14px 24px;
+  border-radius: 50px;
+  letter-spacing: 0.08em;
+  box-shadow: 0 4px 16px rgba(160,132,96,0.3);
+  transition: background 0.22s cubic-bezier(.25,.46,.45,.94);
+}
+
+.floating-cta a:hover {
+  background: #8b7352;
+  color: #fff;
+  transition: background 0.48s cubic-bezier(.25,.46,.45,.94);
+}
+
+.floating-cta svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+@media (max-width: 768px) {
+  .floating-cta {
+    display: block;
+  }
+  body {
+    padding-bottom: 72px;
+  }
+}
+
+/* ============================================
    FOOTER
    ============================================ */
 .footer {
@@ -669,6 +1001,10 @@ img {
   .cta-message {
     font-size: 1.5rem;
   }
+
+  .trouble-question {
+    font-size: 1.35rem;
+  }
 }
 
 @media (min-width: 900px) {
@@ -680,8 +1016,12 @@ img {
     min-height: 90vh;
   }
 
-  .concept, .menu, .voice, .access, .cta {
+  .concept, .menu, .voice, .access, .cta, .trouble, .flow, .owner, .faq {
     padding: 100px 20px;
+  }
+
+  .mid-cta {
+    padding: 60px 20px;
   }
 }
 </style>
@@ -713,7 +1053,43 @@ img {
       あなた<span class="sm">の</span>身体<span class="sm">に</span>寄り添う、やさしい手<span class="sm">の</span>ぬくもり。
     </p>
     <p class="hero-shop-name">もみ処ひまわり</p>
-    <p class="hero-since">since 2012</p>
+    <p class="hero-since">since 2012 &#8212; 口コミ90件超<span class="sm">の</span>信頼</p>
+    <div class="hero-cta-wrap">
+      <a href="tel:0929331108" class="hero-tel-number" aria-label="電話で予約する: 092-933-1108">
+        <svg style="display:inline-block;vertical-align:middle;width:20px;height:20px;fill:#a08460;margin-right:4px;" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
+        092-933-1108
+      </a>
+      <p class="hero-tel-note">ご予約・ご相談<span class="sm">は</span>お電話<span class="sm">で</span>お気軽<span class="sm">に</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TROUBLE（お悩み共感セクション）
+     ============================================ -->
+<section class="trouble bg-cream" id="trouble">
+  <div class="container">
+    <div class="divider">
+      <span class="divider-line"></span>
+      <span class="divider-dot"></span>
+      <span class="divider-line"></span>
+    </div>
+    <p class="trouble-question">
+      こんなお悩み、<br>ありませんか？
+    </p>
+    <ul class="trouble-list">
+      <li>肩<span class="sm">が</span>ガチガチ<span class="sm">で</span>、首<span class="sm">が</span>回らない</li>
+      <li>腰<span class="sm">が</span>重くて、朝起きるのがつらい</li>
+      <li>デスクワーク<span class="sm">で</span>背中<span class="sm">が</span>バリバリ<span class="sm">に</span>張っている</li>
+      <li>立ち仕事<span class="sm">で</span>足<span class="sm">が</span>パンパン</li>
+      <li>疲れ<span class="sm">が</span>抜けず、ぐっすり眠れない</li>
+      <li>どこ<span class="sm">に</span>行けばいいか分からず、放置してしまっている</li>
+    </ul>
+    <p class="trouble-answer">
+      ひとつでも当てはまったら、<br>
+      もみ処ひまわり<span class="sm">に</span>ご相談ください。<br>
+      <span class="sm" style="color:#8c7e6e;">12年<span class="sm">の</span>経験<span class="sm">で</span>、あなた<span class="sm">の</span>身体<span class="sm">に</span>合った施術<span class="sm">を</span>ご提案します。</span>
+    </p>
   </div>
 </section>
 
@@ -797,6 +1173,88 @@ img {
 </section>
 
 <!-- ============================================
+     中間CTA（メニュー後）
+     ============================================ -->
+<section class="mid-cta">
+  <div class="container">
+    <p class="mid-cta-text">
+      メニュー<span class="sm">で</span>迷ったら、<br>お電話<span class="sm">で</span>ご相談ください
+    </p>
+    <p class="mid-cta-loss">
+      我慢<span class="sm">を</span>続けると、身体<span class="sm">の</span>不調<span class="sm">は</span>どんどん深くなります
+    </p>
+    <a href="tel:0929331108" class="cta-button" aria-label="電話で予約する: 092-933-1108">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
+      092-933-1108
+    </a>
+  </div>
+</section>
+
+<!-- ============================================
+     FLOW（施術の流れ）
+     ============================================ -->
+<section class="flow bg-warm" id="flow">
+  <div class="container">
+    <p class="section-label">Flow</p>
+    <h2 class="section-title">施術<span class="sm">の</span>流れ</h2>
+    <p class="section-lead">
+      初めて<span class="sm">の</span>方<span class="sm">も</span>安心。<br>
+      ご来店から施術まで<span class="sm">の</span>流れ<span class="sm">を</span>ご紹介します。
+    </p>
+    <div class="flow-steps">
+      <div class="flow-step" data-step="1">
+        <h3 class="flow-step-title">ご来店・受付</h3>
+        <p class="flow-step-text">
+          お店<span class="sm">に</span>到着されましたら、まず<span class="sm">は</span>リラックス。落ち着いた空間<span class="sm">で</span>お迎えします。
+        </p>
+      </div>
+      <div class="flow-step" data-step="2">
+        <h3 class="flow-step-title">カウンセリング</h3>
+        <p class="flow-step-text">
+          今日<span class="sm">の</span>お身体<span class="sm">の</span>状態<span class="sm">や</span>気になる箇所<span class="sm">を</span>お聞きします。「肩だけ重点的<span class="sm">に</span>」など<span class="sm">の</span>ご要望<span class="sm">も</span>遠慮なくどうぞ。
+        </p>
+      </div>
+      <div class="flow-step" data-step="3">
+        <h3 class="flow-step-title">施術</h3>
+        <p class="flow-step-text">
+          お身体<span class="sm">の</span>状態<span class="sm">に</span>合わせ、力加減<span class="sm">を</span>調整しながら丁寧<span class="sm">に</span>ほぐしていきます。施術中<span class="sm">も</span>お声がけください。
+        </p>
+      </div>
+      <div class="flow-step" data-step="4">
+        <h3 class="flow-step-title">アフターケア</h3>
+        <p class="flow-step-text">
+          施術後<span class="sm">の</span>お身体<span class="sm">の</span>状態<span class="sm">を</span>お伝えし、日常生活<span class="sm">で</span>のセルフケア<span class="sm">も</span>アドバイス。次回<span class="sm">の</span>ご予約<span class="sm">も</span>承ります。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     OWNER（店主メッセージ）
+     ============================================ -->
+<section class="owner bg-cream" id="owner">
+  <div class="container">
+    <p class="section-label">Message</p>
+    <h2 class="section-title">店主<span class="sm">より</span></h2>
+    <p class="section-lead">
+      12年間、変わらない想い<span class="sm">を</span>込めて。
+    </p>
+    <div class="owner-card">
+      <div class="owner-icon" aria-hidden="true">&#127803;</div>
+      <p class="owner-name">もみ処ひまわり 店主</p>
+      <p class="owner-role">開業 平成24年（2012年）</p>
+      <p class="owner-message">
+        開業してから12年以上、一人ひとり<span class="sm">の</span>お客さま<span class="sm">の</span>お身体<span class="sm">と</span>真剣<span class="sm">に</span>向き合ってまいりました。<br><br>
+        「来てよかった」「楽<span class="sm">に</span>なった」<span class="sm">と</span>言っていただける<span class="sm">の</span>が、何より<span class="sm">の</span>喜びです。<br><br>
+        大きなお店ではありませんが、だからこそ一人ひとり<span class="sm">に</span>丁寧<span class="sm">に</span>、心<span class="sm">を</span>込めた施術<span class="sm">を</span>お届けできます。肩こり<span class="sm">や</span>腰痛、日々<span class="sm">の</span>疲れ<span class="sm">で</span>お悩み<span class="sm">の</span>方、まず<span class="sm">は</span>お気軽<span class="sm">に</span>お電話ください。<br><br>
+        あなた<span class="sm">の</span>お越し<span class="sm">を</span>、心よりお待ちしております。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
      VOICE
      ============================================ -->
 <section class="voice bg-green" id="voice">
@@ -840,9 +1298,62 @@ img {
 </section>
 
 <!-- ============================================
+     中間CTA（VOICE後）
+     ============================================ -->
+<section class="mid-cta">
+  <div class="container">
+    <p class="mid-cta-text">
+      あなた<span class="sm">も</span>、この「楽<span class="sm">に</span>なった」<span class="sm">を</span><br>体感しませんか？
+    </p>
+    <p class="mid-cta-loss">
+      「そのうち治る」<span class="sm">と</span>思っていませんか？ 放置するほど回復<span class="sm">に</span>時間<span class="sm">が</span>かかります
+    </p>
+    <a href="tel:0929331108" class="cta-button" aria-label="電話で予約する: 092-933-1108">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
+      今すぐ電話<span class="sm">で</span>予約する
+    </a>
+  </div>
+</section>
+
+<!-- ============================================
+     FAQ
+     ============================================ -->
+<section class="faq bg-warm" id="faq">
+  <div class="container">
+    <p class="section-label">FAQ</p>
+    <h2 class="section-title">よくあるご質問</h2>
+    <p class="section-lead">
+      初めて<span class="sm">の</span>方<span class="sm">から</span>よくいただくご質問<span class="sm">を</span>まとめました。
+    </p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <p class="faq-q">予約<span class="sm">は</span>必要ですか？</p>
+        <p class="faq-a">お電話<span class="sm">で</span>のご予約<span class="sm">を</span>おすすめしています。当日<span class="sm">の</span>空き状況<span class="sm">も</span>お気軽<span class="sm">に</span>お問い合わせください。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">どんな服装<span class="sm">で</span>行けばいいですか？</p>
+        <p class="faq-a">動きやすい服装<span class="sm">で</span>お越しいただければ大丈夫です。お着替え<span class="sm">の</span>ご用意<span class="sm">も</span>ございますので、お仕事帰り<span class="sm">で</span>もお気軽<span class="sm">に</span>どうぞ。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">施術時間<span class="sm">は</span>どのくらいですか？</p>
+        <p class="faq-a">メニュー<span class="sm">に</span>よって異なります。お電話<span class="sm">で</span>ご相談いただければ、お身体<span class="sm">の</span>状態<span class="sm">に</span>合ったお時間<span class="sm">を</span>ご提案します。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">痛く<span class="sm">は</span>ないですか？</p>
+        <p class="faq-a">力加減<span class="sm">は</span>お一人おひとり<span class="sm">に</span>合わせて調整します。施術中<span class="sm">も</span>お声がけいただければ、いつでも変更可能です。ご安心ください。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">駐車場<span class="sm">は</span>ありますか？</p>
+        <p class="faq-a">お車<span class="sm">で</span>お越し<span class="sm">の</span>方<span class="sm">も</span>ご利用いただけます。詳しく<span class="sm">は</span>お電話<span class="sm">に</span><span class="sm">て</span>ご確認ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
      ACCESS
      ============================================ -->
-<section class="access bg-warm" id="access">
+<section class="access bg-cream" id="access">
   <div class="container">
     <p class="section-label">Access</p>
     <h2 class="section-title">店舗情報</h2>
@@ -918,6 +1429,16 @@ img {
   <p class="footer-tel"><a href="tel:0929331108">092-933-1108</a></p>
   <p class="footer-copy">&copy; 2024 もみ処ひまわり All Rights Reserved.</p>
 </footer>
+
+<!-- ============================================
+     FLOATING CTA（モバイル固定）
+     ============================================ -->
+<div class="floating-cta" aria-label="電話で予約">
+  <a href="tel:0929331108">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
+    今すぐ電話<span class="sm">で</span>予約 092-933-1108
+  </a>
+</div>
 
 </body>
 </html>
